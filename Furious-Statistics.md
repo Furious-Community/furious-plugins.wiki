@@ -1,0 +1,1 @@
+The Furious Statistics plugin.
