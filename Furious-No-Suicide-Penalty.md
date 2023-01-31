@@ -1,0 +1,1 @@
+The Furious No Suicide Penalty plugin.
