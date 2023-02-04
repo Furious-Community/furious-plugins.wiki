@@ -16,33 +16,33 @@ The following list of plugins were ran at one point but not all plugins ended up
 | Furious-Caa | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Caa) | Deprecated | Allows for questions to be answered through chat commands. |
 | Furious-Commands | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Commands) | Unfinished | Registers a set of basic commands for use on the server by players. |
 | Furious-Crates | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Crates) | Active | Allows for crates to spawn on the map either randomly or through admin commands which players can touch for free rewards. |
-| Furious-Custommodels | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Custommodels) | Deprecated |  |
-| Furious-Cvars | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Cvars) | Active |  |
-| Furious-Deathmenu | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Deathmenu) | Active |  |
-| Furious-Discord-Bans | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Discord-Bans) | Active |  |
-| Furious-Ffa | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Ffa) | Active |  |
-| Furious-Flashonhit | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Flashonhit) | Active |  |
-| Furious-Forceslots | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Forceslots) | Active |  |
-| Furious-Hitmarker-Models | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarker-Models) | Deprecated |  |
-| Furious-Hitmarker-Models2 | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarker-Models2) | Deprecated |  |
-| Furious-Hitmarkers | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarkers) | Active |  |
-| Furious-Killstreaks | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Killstreaks) | Active |  |
-| Furious-Knifefight | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Knifefight) | Active |  |
-| Furious-Maps | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Maps) | Active |  |
-| Furious-Models | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Models) | Active |  |
+| Furious-Custommodels | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Custommodels) | Deprecated | Allows for players to have custom models and custom arms. |
+| Furious-Cvars | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Cvars) | Active | Allows for manual enforcement or reloading of client ConVars. |
+| Furious-Deathmenu | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Deathmenu) | Active | Opens up a menu upon death players can access profile viewing, ranks, for redis and more. |
+| Furious-Discord-Bans | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Discord-Bans) | Active | Automatically handles sending ban messages from SourceBans to a Discord server channel. |
+| Furious-Ffa | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Ffa) | Active | Adds in a free for player for players upon death until the round ends between other dead players. |
+| Furious-Flashonhit | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Flashonhit) | Active | Adds an effect for players which slightly flashes the player whenever they're hurt. |
+| Furious-Forceslots | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Forceslots) | Active | Forces players to use certain slots only. |
+| Furious-Hitmarker-Models | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarker-Models) | Deprecated | Adds in dynamic hit markers through dynamic props. |
+| Furious-Hitmarker-Models2 | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarker-Models2) | Deprecated | Adds in dynamic hit markers through dynamic props. |
+| Furious-Hitmarkers | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarkers) | Active | Adds in dynamic hit markers through overlays and other screen elements. |
+| Furious-Killstreaks | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Killstreaks) | Active | Adds in dynamic screen elements based on kill streaks. |
+| Furious-Knifefight | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Knifefight) | Active | Allows players to automatically or manually fight each other with only knives. |
+| Furious-Maps | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Maps) | Active | Automatically changes to a more popular map if the server is empty. |
+| Furious-Models | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Models) | Active | Allows for players to have custom models and custom arms. |
 | Furious-Newcaa | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Newcaa) | Active | Allows for questions to be answered through chat commands. |
-| Furious-No-Ragdolls | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-No-Ragdolls) | Active |  |
-| Furious-No-Suicide-Penalty | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-No-Suicide-Penalty) | Active |  |
-| Furious-Noscope | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Noscope) | Deprecated |  |
-| Furious-Queue | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Queue) | Deprecated |  |
-| Furious-Recordings | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Recordings) | Active |  |
-| Furious-Resetscore | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Resetscore) | Active |  |
-| Furious-Seasonrewards | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Seasonrewards) | Unfinished |  |
-| Furious-Spawnprotection | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Spawnprotection) | Deprecated |  |
-| Furious-Statistics | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Statistics) | Active |  |
-| Furious-Store | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Store) | Active |  |
-| Furious-Tags | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Tags) | Active |  |
-| Furious-Teams | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Teams) | Deprecated |  |
-| Furious-Vendetta | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Vendetta) | Unfinished |  |
-| Furious-VIP | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-VIP) | Active |  |
-| Furious-Weapons | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Weapons) | Active |  |
+| Furious-No-Ragdolls | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-No-Ragdolls) | Active | Stops ragdolls from spawning on the server. |
+| Furious-No-Suicide-Penalty | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-No-Suicide-Penalty) | Active | Disables any penalties that may occur if you kill yourself. |
+| Furious-Noscope | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Noscope) | Deprecated | Automatically updates accuracy values based on scope values for the AP. |
+| Furious-Queue | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Queue) | Deprecated | Forces players to connect in certain orders based on a queue system. |
+| Furious-Recordings | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Recordings) | Active | Automatically records demo files to be uploaded or moved elsewhere on the system and bzipped up. |
+| Furious-Resetscore | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Resetscore) | Active | Stores player data values which are saved between reconnects and allows player to reset those values manually like frags, deaths, score, mvp count and assists. |
+| Furious-Seasonrewards | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Seasonrewards) | Unfinished | Adds rewards based on seasons for players who participated in those seasons like items and credits in the store. |
+| Furious-Spawnprotection | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Spawnprotection) | Deprecated | Adds in protection for players on initial spawn so they don't die instantly. |
+| Furious-Statistics | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Statistics) | Active | A very hefty plugin which allows for players statistics to be saved overtime. |
+| Furious-Store | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Store) | Active | A very hefty plugin which allows for players to purchase and use items in the store with credits. |
+| Furious-Tags | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Tags) | Active | Allows for players to manage their chat tags. |
+| Furious-Teams | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Teams) | Deprecated | Allows for players to open MOTD windows for certain teams and clans including showing top teams and top clans. (NO LONGER WORKING AS CSGO PATCHED OUT MOTDS) |
+| Furious-Vendetta | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Vendetta) | Unfinished | This plugin does... something? |
+| Furious-VIP | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-VIP) | Active | Allows for features to be added to the server which VIP members can take advantage of. |
+| Furious-Weapons | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Weapons) | Active | Automatically handles drop shots and spread accuracy for weapons. |
