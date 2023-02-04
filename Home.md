@@ -12,11 +12,11 @@ The following list of plugins were ran at one point but not all plugins ended up
 | Furious-Armor | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Armor) | Active | Gives players armor automatically on spawn and enforces a max armor value allowed per player. |
 | Furious-Autobalance | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Autobalance) | Active | Automatically manages player auto balance between rounds, asks players if they want to switch and adds in fade effects. |
 | Furious-AWP | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-AWP) | Active | Properly sets AWP spread at the correct times for players and spectators of those players. |
-| Furious-Breatheonspawn | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Breatheonspawn) | Active | Gives players hud elements and breathing effects on spawn. |
+| Furious-Breatheonspawn | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Breathe-On-Spawn) | Active | Gives players hud elements and breathing effects on spawn. |
 | Furious-Caa | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Caa) | Deprecated | Allows for questions to be answered through chat commands. |
 | Furious-Commands | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Commands) | Unfinished | Registers a set of basic commands for use on the server by players. |
 | Furious-Crates | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Crates) | Active | Allows for crates to spawn on the map either randomly or through admin commands which players can touch for free rewards. |
-| Furious-Custommodels | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Custommodels) | Deprecated | Allows for players to have custom models and custom arms. |
+| Furious-Custommodels | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Custom-Models) | Deprecated | Allows for players to have custom models and custom arms. |
 | Furious-Cvars | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Cvars) | Active | Allows for manual enforcement or reloading of client ConVars. |
 | Furious-Deathmenu | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Deathmenu) | Active | Opens up a menu upon death players can access profile viewing, ranks, for redis and more. |
 | Furious-Discord-Bans | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Discord-Bans) | Active | Automatically handles sending ban messages from SourceBans to a Discord server channel. |
@@ -24,7 +24,7 @@ The following list of plugins were ran at one point but not all plugins ended up
 | Furious-Flashonhit | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Flashonhit) | Active | Adds an effect for players which slightly flashes the player whenever they're hurt. |
 | Furious-Forceslots | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Forceslots) | Active | Forces players to use certain slots only. |
 | Furious-Hitmarker-Models | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarker-Models) | Deprecated | Adds in dynamic hit markers through dynamic props. |
-| Furious-Hitmarker-Models2 | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarker-Models2) | Deprecated | Adds in dynamic hit markers through dynamic props. |
+| Furious-Hitmarker-Models2 | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarkers-Models2) | Deprecated | Adds in dynamic hit markers through dynamic props. |
 | Furious-Hitmarkers | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Hitmarkers) | Active | Adds in dynamic hit markers through overlays and other screen elements. |
 | Furious-Killstreaks | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Killstreaks) | Active | Adds in dynamic screen elements based on kill streaks. |
 | Furious-Knifefight | [Wiki](https://github.com/Furious-Community/furious-plugins/wiki/Furious-Knifefight) | Active | Allows players to automatically or manually fight each other with only knives. |
