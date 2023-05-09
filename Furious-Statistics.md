@@ -6,6 +6,7 @@ Description
  - Player Statistics module for Furious Clan.
 
 ConVars
+ - sm_furious_statistics_version - VERSION CONTROL
  - sm_furious_statistics_status 1 - Status of the plugin.\n(1 = on, 0 = off)
  - sm_furious_statistics_config_ranks configs/furious/furious_ranks.cfg - Name of the ranks config to use.
  - sm_furious_statistics_config_tiers configs/furious/furious_tiers.cfg - Name of the tiers config to use.
