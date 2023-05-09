@@ -6,6 +6,7 @@ Description
  - Store module for Furious Clan.
 
 ConVars
+ - sm_furious_store_version - VERSION CONTROL
  - sm_furious_store_status 1 - Status of the plugin.\n(1 = on, 0 = off)
  - sm_furious_store_config configs/furious/furious_store.cfg - Name of the config file to use.
  - sm_furious_store_table_items furious_global_store_items - Name of the database table to use in side the global database for items.
